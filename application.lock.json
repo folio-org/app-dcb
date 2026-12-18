@@ -1,12 +1,12 @@
 {
-  "id" : "app-dcb-2.1.0-SNAPSHOT.100200000011930",
+  "id" : "app-dcb-2.1.0-SNAPSHOT.100200000011986",
   "name" : "app-dcb",
-  "version" : "2.1.0-SNAPSHOT.100200000011930",
+  "version" : "2.1.0-SNAPSHOT.100200000011986",
   "description" : "Application for DCB related transactions in folio",
   "modules" : [ {
-    "id" : "mod-dcb-2.1.0-SNAPSHOT.2422",
+    "id" : "mod-dcb-2.1.0-SNAPSHOT.2435",
     "name" : "mod-dcb",
-    "version" : "2.1.0-SNAPSHOT.2422"
+    "version" : "2.1.0-SNAPSHOT.2435"
   }, {
     "id" : "edge-dcb-2.1.0-SNAPSHOT.2096",
     "name" : "edge-dcb",
@@ -27,7 +27,7 @@
     "preRelease" : "only"
   } ],
   "moduleDescriptors" : [ {
-    "id" : "mod-dcb-2.1.0-SNAPSHOT.2422",
+    "id" : "mod-dcb-2.1.0-SNAPSHOT.2435",
     "name" : "Manage DCB related transactions in folio.",
     "requires" : [ {
       "id" : "request-storage",
@@ -280,7 +280,7 @@
       }
     },
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-dcb:2.1.0-SNAPSHOT.2422",
+      "dockerImage" : "folioci/mod-dcb:2.1.0-SNAPSHOT.2435",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
