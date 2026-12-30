@@ -1,20 +1,20 @@
 {
-  "id" : "app-dcb-2.1.0-SNAPSHOT.100200000011999",
+  "id" : "app-dcb-2.1.0-SNAPSHOT.100200000012000",
   "name" : "app-dcb",
-  "version" : "2.1.0-SNAPSHOT.100200000011999",
+  "version" : "2.1.0-SNAPSHOT.100200000012000",
   "description" : "Application for DCB related transactions in folio",
   "modules" : [ {
-    "id" : "edge-dcb-2.1.0-SNAPSHOT.2111",
-    "name" : "edge-dcb",
-    "version" : "2.1.0-SNAPSHOT.2111"
+    "id" : "mod-circulation-item-2.1.0-SNAPSHOT.2089",
+    "name" : "mod-circulation-item",
+    "version" : "2.1.0-SNAPSHOT.2089"
   }, {
     "id" : "mod-dcb-2.1.0-SNAPSHOT.2435",
     "name" : "mod-dcb",
     "version" : "2.1.0-SNAPSHOT.2435"
   }, {
-    "id" : "mod-circulation-item-2.1.0-SNAPSHOT.2080",
-    "name" : "mod-circulation-item",
-    "version" : "2.1.0-SNAPSHOT.2080"
+    "id" : "edge-dcb-2.1.0-SNAPSHOT.2111",
+    "name" : "edge-dcb",
+    "version" : "2.1.0-SNAPSHOT.2111"
   } ],
   "uiModules" : [ ],
   "dependencies" : [ {
@@ -385,7 +385,7 @@
       }
     }
   }, {
-    "id" : "mod-circulation-item-2.1.0-SNAPSHOT.2080",
+    "id" : "mod-circulation-item-2.1.0-SNAPSHOT.2089",
     "name" : "Circulation Item API module",
     "requires" : [ {
       "id" : "login",
@@ -455,7 +455,7 @@
       "description" : "update circulation item"
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-circulation-item:2.1.0-SNAPSHOT.2080",
+      "dockerImage" : "folioci/mod-circulation-item:2.1.0-SNAPSHOT.2089",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
